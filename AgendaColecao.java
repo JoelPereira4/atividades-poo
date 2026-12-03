@@ -3,6 +3,7 @@ import java.util.ArrayList;
 public class AgendaColecao {
     private ArrayList<Contato> contatos;
 
+    
     public AgendaColecao() {
         this.contatos = new ArrayList<>();
     }
