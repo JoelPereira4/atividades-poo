@@ -5,6 +5,7 @@ public class Intervalo {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
 
+        
         System.out.print("Digite o limite inferior: ");
         int inferior = entrada.nextInt();
 
