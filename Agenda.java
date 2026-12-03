@@ -4,6 +4,7 @@ public class Agenda {
     public Agenda() {
         this.pessoas = new Pessoa[10];
     }
+    
 
     public void armazenarPessoa(String nome, int idade, float altura) {
         for (int i = 0; i < pessoas.length; i++) {
