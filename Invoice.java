@@ -4,7 +4,6 @@ public class Invoice {
     private int quantidade;
     private double precoUnitario;
 
-
     public Invoice(String numeroItem, String descricao, int quantidade, double precoUnitario) {
         this.numeroItem = numeroItem;
         this.descricao = descricao;
