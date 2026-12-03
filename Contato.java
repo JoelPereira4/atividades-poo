@@ -3,6 +3,7 @@ public class Contato {
     private int idade;
     private float altura;
 
+    
     public Contato(String nome, int idade, float altura) {
         this.nome = nome;
         this.idade = idade;
