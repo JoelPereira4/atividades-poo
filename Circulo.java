@@ -6,6 +6,7 @@ public class Circulo {
         this.origem = origem;
         this.raio = raio;
     }
+    
 
     public Circulo(int raio, int x, int y) {
         this.origem = new Ponto(x, y);
