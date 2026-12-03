@@ -8,6 +8,7 @@ public class Pessoa {
         this.idade = idade;
         this.altura = altura;
     }
+    
 
     public String getNome() {
         return nome;
